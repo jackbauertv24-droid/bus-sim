@@ -1,0 +1,17 @@
+{
+  "name": "hk-bus-sim-generator",
+  "version": "1.0.0",
+  "description": "Generates a Roblox .rbxlx place file for a Hong Kong Route 608 Bus Simulator",
+  "main": "generate-bus-sim.js",
+  "scripts": {
+    "generate": "node generate-bus-sim.js"
+  },
+  "keywords": ["roblox", "bus-simulator", "hong-kong", "openstreetmap"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "xmlbuilder2": "^3.1.1"
+  }
+}
